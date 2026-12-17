@@ -1,1 +1,1 @@
-print("Hello world")
+print("DAY 2 AS A PYTHON DEVELOPER")
